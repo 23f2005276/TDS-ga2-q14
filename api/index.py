@@ -53,4 +53,5 @@ async def check_latency(request: Request):
             "breaches":    int(np.sum(lat > threshold_ms)),
         }
 
-    return JSONResponse(results)
+    return JSONResponse({"regions": results})
+
